@@ -3,8 +3,14 @@ name: Tests
 on:
   push:
     branches: [ main ]
+
   pull_request:
     branches: [ main ]
+
+  schedule:  # at 03:06 on day-of-month 15
+    - cron: '6 3 15 * *'
+
+  workflow_dispatch:
 
 jobs:
   test:
